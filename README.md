@@ -20,14 +20,14 @@
 
 | 프로젝트 | 역할 | 내용 |
 |---|---|---|
-| **MoVine** — AI 양궁 퍼포먼스 플랫폼 ([서비스](https://ar2.tempodiall.com)) | V1 단독 개발 · V2 Backend | 엔드 영상을 화살 단위로 자동 분할해 자세·리듬을 분석. FastAPI · PostgreSQL · AWS(ECS·SQS·RDS·S3) 비동기 분석 파이프라인 |
-| **KM** — AI 골프 스윙 분석 | 분석 서버·런치패드·API·웹 (4인 팀) | 측면+정면 듀얼 뷰를 타석 PC 촬영부터 정면 영상 분석, 동기 재생 UI까지 구현 |
+| **MoVine** — AI 양궁 퍼포먼스 플랫폼 ([서비스](https://app.tempodiall.com) · [App Store](https://apps.apple.com/kr/app/movine/id6796527841) · [Google Play](https://play.google.com/store/apps/details?id=com.tempodiall.aimly)) | V1 단독 개발 · V2 Backend · 앱 기능 참여 | 엔드 영상을 화살 단위로 자동 분할해 자세·리듬을 분석, 2026.11 App Store·Google Play 출시. FastAPI · PostgreSQL · AWS(ECS·SQS·RDS·S3) 비동기 분석 파이프라인, React Native(Expo) 앱 |
+| **KM** — AI 골프 스윙 분석 ([시연 영상](https://drive.google.com/file/d/1DX4zSkS3s_N9M0cotPOiZ5-2aiphcUeI/view)) | 분석 서버·런치패드·API·웹 (4인 팀) | 2024.01 – 2026.09 운영, 계정 221개·스윙 영상 4,838개. 측면+정면 듀얼 뷰를 타석 PC 촬영부터 정면 영상 분석, 동기 재생 UI까지 구현 |
 | **자율주행 AI 챌린지 2025** | 팀장 | 실시간 시맨틱 세그멘테이션, 연산량 제한 안에서 mIoU 42.22 → 50.97, 43팀 중 9위 |
 | [Luckthon](https://github.com/Youngbeen-Noh/Luckthon) | CV 서버·웹 연동 | YOLO11 인원 산출로 건물 평면도 위에 실시간 혼잡도 표시 |
 | [AI_project](https://github.com/Youngbeen-Noh/AI_project) | 개인 | 프레임워크 없이 CUDA C++로 MLP 순전파·역전파 직접 구현 |
 
-> 연구실 프로젝트(MoVine, KM)는 비공개 저장소라 코드 대신 서비스와 포트폴리오로 소개합니다.
+> 연구실 프로젝트(MoVine, KM)는 비공개 저장소라 코드 대신 서비스·시연 영상과 포트폴리오로 소개합니다.
 
 ## Tech
 
-`Python` `PyTorch` `MediaPipe` `YOLO` `OpenCV` `FastAPI` `NestJS` `PostgreSQL` `AWS` `Docker` `React`
+`Python` `PyTorch` `MediaPipe` `YOLO` `OpenCV` `FastAPI` `NestJS` `PostgreSQL` `AWS` `Docker` `React` `React Native(Expo)`
